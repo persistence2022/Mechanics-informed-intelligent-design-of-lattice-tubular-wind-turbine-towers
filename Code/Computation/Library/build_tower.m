@@ -87,7 +87,7 @@ audit.node_groups=[lower.metadata.node_groups(keepNode);reshape({u.nodes.compone
 for j=1:numel(audit.face_checks)
     audit.face_checks(j).corner_nodes=reshape(map(audit.face_checks(j).corner_nodes),1,[]);audit.face_checks(j).centre_node=map(audit.face_checks(j).centre_node);
 end
-audit.interpretation='Full tower; new lower construction plus user-authorized upper input parameters; all responses require new solution';
+audit.interpretation='The assembled tower combines the lattice geometry, the reference tube and the rotor-nacelle assembly.';
 audit.provisional_upper_discarded=true;model.metadata=audit;
                                                                            
 rows=zeros(numel(u.elements),12);
